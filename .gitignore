@@ -1,0 +1,9 @@
+__pycache__/
+venv/
+logs/
+
+aegis_context.json
+crawl_codebase.py
+init.md
+codebase_context.json
+crawl_codebase.py
